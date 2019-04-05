@@ -1,6 +1,6 @@
 To run the whole simulation from scratch with the expression ```docker-compose up``` would be very clunky in the development process. Hence, in this section a workflow for the development process will be explained.
 
-First of all, for this workflow further requirements are needed, which are explained in the 'Requirements' section. If everything is properly installed, open your terminal, go into the ```lem_sim``` directory and type in:
+First of all, for this workflow further requirements are needed, which are explained in the [requirements](https://github.com/nreinhol/lem_sim/wiki/Requirements) section. If everything is properly installed, open your terminal, go into the ```lem_sim``` directory and type in:
 
 ```
 docker-compose up ganache
