@@ -8,7 +8,7 @@ docker-compose up ganache
 
 Once the ganache container is started, it is possible to develop and test the python application without starting the whole simulation itself.
 
-To do that, open a new window in your terminal and go into the 'pyapp' directory 
+To do that, open a new window in your terminal and go into the ```pyapp``` directory 
 ```
 cd /path/to/lem_sim/pyapp
 ```
