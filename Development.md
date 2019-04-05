@@ -21,4 +21,4 @@ After the successful set up, type in the following expression to run the python 
 make simulate
 ```
 
-Now you can make changes in the python code and to test your code with just running this expression. 
+Now you can make changes in the python code and test your code with just running this expression. 
