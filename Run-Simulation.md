@@ -41,5 +41,5 @@ After the successful set up, type in the following expression to run the python 
 ### Tipps
 
 * To redeploy the contracts without making any changes in the contracts code, use the following command:  
-```truffle migrate --reset --network development```  
-Otherwise, you have to restart the local blockchain and deploy the contract (Step
+```truffle migrate --reset --network development```    
+Otherwise, you have to restart the local blockchain and deploy the contract
