@@ -52,8 +52,30 @@ Github: https://github.com/trufflesuite/ganache-cli
 
 ```
 Commands:
-
 -a or --accounts:               Specify the number of accounts to generate at startup.
 -e or --defaultBalanceEther:    Amount of ether to assign each test account. Default is 100.
--b or --blockTime:              Specify blockTime in seconds for automatic mining. If you don't specify this           flag, ganache will instantly mine a new block for every transaction. Using the this flag is discouraged unless you have tests which require a specific mining interval
+-b or --blockTime:              Specify blockTime in seconds for automatic mining. If you don't specify this flag, ganache will instantly mine a new block for every transaction. Using the this flag is discouraged unless you have tests which require a specific mining interval
+-g or --gasPrice:               The price of gas in wei (defaults to 20000000000)
+-l or --gasLimit:               The block gas limit (defaults to 0x6691b7)
+-q or --quiet:                  Run ganache-cli without any logs.
+-v or --verbose:                Log all requests and responses to stdout
 ```
+
+To use or change any of these commands, you have to configure it in the _docker-compose.yml_ file. This file can be found in ```path/to/lem_sim/docker-compose.yml``` and looks like the following:
+
+```python
+version: "3"
+
+services:
+  ganache:
+    image: trufflesuite/ganache-cli:v6.4.1 
+    ports:
+      - "8545:8545"
+    command: ["-a 3", "-e 100"]
+  agents:
+    build: .
+    depends_on:
+      - ganache 
+```
+
+Configure you parameter in the brackets of the _command_ flag. In this example, the local blockchain contains three accounts with a default balance of 100 ether.
