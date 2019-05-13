@@ -78,4 +78,4 @@ services:
       - ganache 
 ```
 
-Configure you parameter in the brackets of the _command_ flag. In this example, the local blockchain contains three accounts with a default balance of 100 ether.
+Configure you parameter in the brackets of the _command_ flag. In this example(```command: ["-a 3", "-e 100"]```) the local blockchain contains three accounts with a default balance of 100 ether.
