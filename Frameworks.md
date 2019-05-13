@@ -10,11 +10,10 @@ Truffle is a development environment, testing framework and asset pipeline for E
 * Instant rebuilding of assets during development.
 * External script runner that executes scripts within a Truffle environment.
 
-Homepage: https://truffleframework.com/  
+Homepage: https://truffleframework.com/   
 Github: https://github.com/trufflesuite/truffle  
 
-***
-
+```
 Usage: truffle <command> [options]
 
 Commands:  
@@ -40,3 +39,21 @@ Commands:
   unbox     Download a Truffle Box, a pre-built Truffle project  
   version   Show version number and exit  
   watch     Watch filesystem for changes and rebuild the project automatically  
+```
+
+### Ganache CLI
+
+Ganache CLI, part of the Truffle suite of Ethereum development tools, is the command line version of Ganache, your personal blockchain for Ethereum development.
+
+Ganache CLI uses ethereumjs to simulate full client behavior and make developing Ethereum applications faster, easier, and safer. It also includes all popular RPC functions and features (like events) and can be run deterministically to make development a breeze.  
+
+Homepage: https://truffleframework.com/  
+Github: https://github.com/trufflesuite/ganache-cli
+
+```
+Commands:
+
+-a or --accounts:               Specify the number of accounts to generate at startup.
+-e or --defaultBalanceEther:    Amount of ether to assign each test account. Default is 100.
+-b or --blockTime:              Specify blockTime in seconds for automatic mining. If you don't specify this           flag, ganache will instantly mine a new block for every transaction. Using the this flag is discouraged unless you have tests which require a specific mining interval
+```
