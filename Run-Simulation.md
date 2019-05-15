@@ -13,11 +13,11 @@ If everything is properly installed, open your terminal and go into the ```lem_s
 
 ```docker-compose up ganache```
 
-2. After that, we need to deploy the smart contract into the running loca blockchain. Therefore, we open another terminal window and change the directory to:
+2. After that, we need to deploy the smart contract into the running local blockchain. Therefore, we open another terminal window and change the directory to:
 
 ```cd /path/to/lem_sim/dealer```
 
-3. To deploy the smart contract type in the following expression:
+3. To deploy the smart contract, type in the following expression:
 
 ```truffle migrate --network development```
 
@@ -31,7 +31,7 @@ Now, we move to the python application. Therefore, change the directory to:
 ```make requirements```
 
 6. This expression will create a virtual environment in the folder ```pyapp/env``` and install all required python packages into this virtual environment.
-After the successful set up, type in the following expression to run the python simulation (Step 1-3)
+After the successful set up, type in the following expression to run the python simulation
 
 ```make simulate```
 
@@ -40,6 +40,6 @@ After the successful set up, type in the following expression to run the python 
 
 ### Tipps
 
-* To redeploy the contracts without making any changes in the contracts code, use the following command:  
+* To redeploy contracts without making any changes in the code base, use the following command:  
 ```truffle migrate --reset --network development```    
 Otherwise, you have to restart the local blockchain and deploy the contract
